@@ -1,0 +1,18 @@
+# Core scientific stack used across the notebooks
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+pillow
+scipy
+
+# Parquet files read by the diabetic-retinopathy extract script
+pyarrow
+
+# Deep learning (practicals 03–05 and 08)
+torch
+torchvision
+
+# Optional: to open the notebooks
+jupyter

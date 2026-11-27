@@ -1,0 +1,37 @@
+# Datasets, weights, caches — do not commit
+data/
+samples/
+checkpoints/
+*.npz
+*.npy
+*.pt
+*.pth
+*.bin
+*.h5
+*.hdf5
+*.keras
+*.onnx
+*.ckpt
+*.pkl
+*.pickle
+
+# Notebook / Python clutter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environments
+.venv/
+venv/
+env/
+
+# Local PDF printouts of notebooks, including the 06/07 exports
+*.pdf

@@ -1,0 +1,5 @@
+Fusion,QWK,Balanced acc,Macro-F1,Macro AUROC,PI-RADS 3 recall,CNN passes / exam,"CNN time / exam (ms, this PC)",Feature dim (deep),LR params after PCA,PCA params
+"LATE  (3 passes/crop), deep only",0.296 ± 0.013,0.440 ± 0.019,0.431 ± 0.013,0.634 ± 0.008,0.256 ± 0.057,6,56,3072,99,98304
+LATE  (3 passes/crop) + hand-crafted,0.462 ± 0.018,0.503 ± 0.022,0.497 ± 0.017,0.700 ± 0.005,0.250 ± 0.054,6,56,3072,123,98304
+"EARLY (1 pass/crop), deep only",0.198 ± 0.014,0.399 ± 0.013,0.389 ± 0.009,0.569 ± 0.009,0.256 ± 0.037,2,20,1024,99,32768
+EARLY (1 pass/crop) + hand-crafted,0.454 ± 0.013,0.469 ± 0.011,0.471 ± 0.006,0.671 ± 0.004,0.196 ± 0.047,2,20,1024,123,32768

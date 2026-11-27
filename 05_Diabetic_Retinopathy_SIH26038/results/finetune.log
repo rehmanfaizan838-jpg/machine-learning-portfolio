@@ -1,0 +1,5 @@
+{'epoch': 1, 'minutes': 0.6}
+{'epoch': 2, 'minutes': 1.2}
+{'epoch': 3, 'minutes': 1.9}
+{'epoch': 4, 'minutes': 2.5}
+{'qwk': 0.9001777305881267, 'acc': 0.8267394270122783, 'idrid_qwk': 0.7112629991055814}

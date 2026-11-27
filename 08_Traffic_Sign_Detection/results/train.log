@@ -1,0 +1,27 @@
+A_full32_baseline {'epoch': 1, 'val_acc': 0.5696629213483146, 'time_s': 12.1}
+A_full32_baseline {'epoch': 2, 'val_acc': 0.853183520599251, 'time_s': 22.0}
+A_full32_baseline {'epoch': 3, 'val_acc': 0.9292134831460674, 'time_s': 33.5}
+A_full32_baseline {'epoch': 4, 'val_acc': 0.9617977528089887, 'time_s': 42.5}
+A_full32_baseline {'epoch': 5, 'val_acc': 0.9734082397003745, 'time_s': 52.2}
+A_full32_baseline {'epoch': 6, 'val_acc': 0.9760299625468165, 'time_s': 61.2}
+A_full32_baseline {'epoch': 7, 'val_acc': 0.9775280898876404, 'time_s': 71.0}
+A_full32_baseline {'epoch': 8, 'val_acc': 0.9764044943820225, 'time_s': 80.4}
+A_full32_baseline TEST acc 0.9834520981789391 fps 1602.5516703307956
+B_roi48 {'epoch': 1, 'val_acc': 0.5614232209737827, 'time_s': 45.5}
+B_roi48 {'epoch': 2, 'val_acc': 0.9337078651685393, 'time_s': 305.1}
+B_roi48 {'epoch': 3, 'val_acc': 0.9752808988764045, 'time_s': 441.5}
+B_roi48 {'epoch': 4, 'val_acc': 0.9655430711610486, 'time_s': 474.6}
+B_roi48 {'epoch': 5, 'val_acc': 0.9872659176029962, 'time_s': 509.3}
+B_roi48 {'epoch': 6, 'val_acc': 0.9876404494382023, 'time_s': 546.3}
+B_roi48 {'epoch': 7, 'val_acc': 0.9887640449438202, 'time_s': 579.4}
+B_roi48 {'epoch': 8, 'val_acc': 0.9887640449438202, 'time_s': 613.2}
+B_roi48 TEST acc 0.988202692003167 fps 1144.8095493232765
+C_roi48_hnm {'epoch': 1, 'val_acc': 0.6378277153558053, 'time_s': 30.9}
+C_roi48_hnm {'epoch': 2, 'val_acc': 0.9647940074906367, 'time_s': 77.3}
+C_roi48_hnm {'epoch': 3, 'val_acc': 0.9775280898876404, 'time_s': 124.3}
+C_roi48_hnm {'epoch': 4, 'val_acc': 0.9775280898876404, 'time_s': 248.0}
+C_roi48_hnm {'epoch': 5, 'val_acc': 0.9801498127340824, 'time_s': 293.1}
+C_roi48_hnm {'epoch': 6, 'val_acc': 0.9775280898876404, 'time_s': 341.6}
+C_roi48_hnm {'epoch': 7, 'val_acc': 0.9835205992509364, 'time_s': 390.4}
+C_roi48_hnm {'epoch': 8, 'val_acc': 0.9831460674157303, 'time_s': 508.2}
+C_roi48_hnm TEST acc 0.9882818685669041 fps 1037.7373522246892

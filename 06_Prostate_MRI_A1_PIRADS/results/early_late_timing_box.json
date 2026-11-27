@@ -1,0 +1,1 @@
+{"late_ms_per_exam": 64, "early_ms_per_exam": 20, "threads": 4, "note": "ResNet-18 CPU forward incl. 64->224 resize; box CPU; 6 vs 2 passes", "speedup": 3.2}

@@ -1,0 +1,26 @@
+0 7 s
+50 32 s
+100 58 s
+150 90 s
+200 120 s
+250 150 s
+300 177 s
+350 205 s
+400 235 s
+450 263 s
+500 290 s
+550 319 s
+If you have questions or suggestions, feel free to open an issue at https://github.com/DIAGNijmegen/picai_prep
+
+If you have questions or suggestions, feel free to open an issue at https://github.com/DIAGNijmegen/picai_prep
+
+If you have questions or suggestions, feel free to open an issue at https://github.com/DIAGNijmegen/picai_prep
+
+If you have questions or suggestions, feel free to open an issue at https://github.com/DIAGNijmegen/picai_prep
+
+If you have questions or suggestions, feel free to open an issue at https://github.com/DIAGNijmegen/picai_prep
+
+If you have questions or suggestions, feel free to open an issue at https://github.com/DIAGNijmegen/picai_prep
+
+late-fusion recompute vs cache: max abs diff 0.0038814544677734375 | mean abs diff 0.00010973308963002637 | cache std 0.7315507531166077
+saved early features (598, 1024) 345 s
